@@ -1,0 +1,932 @@
+[
+  {
+    "prompt": "Retrieve Apple revenue for fiscal year 2000",
+    "expected": {
+      "tool": "get_revenue",
+      "arguments": {
+        "company": "Apple",
+        "fiscal_year": 2000
+      }
+    }
+  },
+  {
+    "prompt": "Retrieve Microsoft revenue for fiscal year 2001",
+    "expected": {
+      "tool": "get_revenue",
+      "arguments": {
+        "company": "Microsoft",
+        "fiscal_year": 2001
+      }
+    }
+  },
+  {
+    "prompt": "Retrieve Nvidia revenue for fiscal year 2002",
+    "expected": {
+      "tool": "get_revenue",
+      "arguments": {
+        "company": "Nvidia",
+        "fiscal_year": 2002
+      }
+    }
+  },
+  {
+    "prompt": "Retrieve Apple revenue for fiscal year 2003",
+    "expected": {
+      "tool": "get_revenue",
+      "arguments": {
+        "company": "Apple",
+        "fiscal_year": 2003
+      }
+    }
+  },
+  {
+    "prompt": "Retrieve Microsoft revenue for fiscal year 2004",
+    "expected": {
+      "tool": "get_revenue",
+      "arguments": {
+        "company": "Microsoft",
+        "fiscal_year": 2004
+      }
+    }
+  },
+  {
+    "prompt": "Retrieve Nvidia revenue for fiscal year 2005",
+    "expected": {
+      "tool": "get_revenue",
+      "arguments": {
+        "company": "Nvidia",
+        "fiscal_year": 2005
+      }
+    }
+  },
+  {
+    "prompt": "Retrieve Apple revenue for fiscal year 2006",
+    "expected": {
+      "tool": "get_revenue",
+      "arguments": {
+        "company": "Apple",
+        "fiscal_year": 2006
+      }
+    }
+  },
+  {
+    "prompt": "Retrieve Microsoft revenue for fiscal year 2007",
+    "expected": {
+      "tool": "get_revenue",
+      "arguments": {
+        "company": "Microsoft",
+        "fiscal_year": 2007
+      }
+    }
+  },
+  {
+    "prompt": "Retrieve Nvidia revenue for fiscal year 2008",
+    "expected": {
+      "tool": "get_revenue",
+      "arguments": {
+        "company": "Nvidia",
+        "fiscal_year": 2008
+      }
+    }
+  },
+  {
+    "prompt": "Retrieve Apple revenue for fiscal year 2009",
+    "expected": {
+      "tool": "get_revenue",
+      "arguments": {
+        "company": "Apple",
+        "fiscal_year": 2009
+      }
+    }
+  },
+  {
+    "prompt": "Retrieve Microsoft revenue for fiscal year 2010",
+    "expected": {
+      "tool": "get_revenue",
+      "arguments": {
+        "company": "Microsoft",
+        "fiscal_year": 2010
+      }
+    }
+  },
+  {
+    "prompt": "Retrieve Nvidia revenue for fiscal year 2011",
+    "expected": {
+      "tool": "get_revenue",
+      "arguments": {
+        "company": "Nvidia",
+        "fiscal_year": 2011
+      }
+    }
+  },
+  {
+    "prompt": "Retrieve Apple revenue for fiscal year 2012",
+    "expected": {
+      "tool": "get_revenue",
+      "arguments": {
+        "company": "Apple",
+        "fiscal_year": 2012
+      }
+    }
+  },
+  {
+    "prompt": "Retrieve Microsoft revenue for fiscal year 2013",
+    "expected": {
+      "tool": "get_revenue",
+      "arguments": {
+        "company": "Microsoft",
+        "fiscal_year": 2013
+      }
+    }
+  },
+  {
+    "prompt": "Retrieve Nvidia revenue for fiscal year 2014",
+    "expected": {
+      "tool": "get_revenue",
+      "arguments": {
+        "company": "Nvidia",
+        "fiscal_year": 2014
+      }
+    }
+  },
+  {
+    "prompt": "What were Apple's sales in 2015?",
+    "expected": {
+      "tool": "get_revenue",
+      "arguments": {
+        "company": "Apple",
+        "fiscal_year": 2015
+      }
+    }
+  },
+  {
+    "prompt": "What were Microsoft's sales in 2016?",
+    "expected": {
+      "tool": "get_revenue",
+      "arguments": {
+        "company": "Microsoft",
+        "fiscal_year": 2016
+      }
+    }
+  },
+  {
+    "prompt": "What were Nvidia's sales in 2017?",
+    "expected": {
+      "tool": "get_revenue",
+      "arguments": {
+        "company": "Nvidia",
+        "fiscal_year": 2017
+      }
+    }
+  },
+  {
+    "prompt": "What were Apple's sales in 2018?",
+    "expected": {
+      "tool": "get_revenue",
+      "arguments": {
+        "company": "Apple",
+        "fiscal_year": 2018
+      }
+    }
+  },
+  {
+    "prompt": "What were Microsoft's sales in 2019?",
+    "expected": {
+      "tool": "get_revenue",
+      "arguments": {
+        "company": "Microsoft",
+        "fiscal_year": 2019
+      }
+    }
+  },
+  {
+    "prompt": "What were Nvidia's sales in 2020?",
+    "expected": {
+      "tool": "get_revenue",
+      "arguments": {
+        "company": "Nvidia",
+        "fiscal_year": 2020
+      }
+    }
+  },
+  {
+    "prompt": "What were Apple's sales in 2021?",
+    "expected": {
+      "tool": "get_revenue",
+      "arguments": {
+        "company": "Apple",
+        "fiscal_year": 2021
+      }
+    }
+  },
+  {
+    "prompt": "What were Microsoft's sales in 2022?",
+    "expected": {
+      "tool": "get_revenue",
+      "arguments": {
+        "company": "Microsoft",
+        "fiscal_year": 2022
+      }
+    }
+  },
+  {
+    "prompt": "What were Nvidia's sales in 2023?",
+    "expected": {
+      "tool": "get_revenue",
+      "arguments": {
+        "company": "Nvidia",
+        "fiscal_year": 2023
+      }
+    }
+  },
+  {
+    "prompt": "What were Apple's sales in 2024?",
+    "expected": {
+      "tool": "get_revenue",
+      "arguments": {
+        "company": "Apple",
+        "fiscal_year": 2024
+      }
+    }
+  },
+  {
+    "prompt": "What were Microsoft's sales in 2025?",
+    "expected": {
+      "tool": "get_revenue",
+      "arguments": {
+        "company": "Microsoft",
+        "fiscal_year": 2025
+      }
+    }
+  },
+  {
+    "prompt": "What were Nvidia's sales in 2026?",
+    "expected": {
+      "tool": "get_revenue",
+      "arguments": {
+        "company": "Nvidia",
+        "fiscal_year": 2026
+      }
+    }
+  },
+  {
+    "prompt": "What were Apple's sales in 2027?",
+    "expected": {
+      "tool": "get_revenue",
+      "arguments": {
+        "company": "Apple",
+        "fiscal_year": 2027
+      }
+    }
+  },
+  {
+    "prompt": "What were Microsoft's sales in 2028?",
+    "expected": {
+      "tool": "get_revenue",
+      "arguments": {
+        "company": "Microsoft",
+        "fiscal_year": 2028
+      }
+    }
+  },
+  {
+    "prompt": "What were Nvidia's sales in 2029?",
+    "expected": {
+      "tool": "get_revenue",
+      "arguments": {
+        "company": "Nvidia",
+        "fiscal_year": 2029
+      }
+    }
+  },
+  {
+    "prompt": "Calculate Apple revenue growth between 2000 and 2001",
+    "expected": {
+      "tool": "calculate_growth",
+      "arguments": {
+        "company": "Apple",
+        "start_year": 2000,
+        "end_year": 2001
+      }
+    }
+  },
+  {
+    "prompt": "Calculate Microsoft revenue growth between 2001 and 2003",
+    "expected": {
+      "tool": "calculate_growth",
+      "arguments": {
+        "company": "Microsoft",
+        "start_year": 2001,
+        "end_year": 2003
+      }
+    }
+  },
+  {
+    "prompt": "Calculate Nvidia revenue growth between 2002 and 2005",
+    "expected": {
+      "tool": "calculate_growth",
+      "arguments": {
+        "company": "Nvidia",
+        "start_year": 2002,
+        "end_year": 2005
+      }
+    }
+  },
+  {
+    "prompt": "Calculate Apple revenue growth between 2003 and 2007",
+    "expected": {
+      "tool": "calculate_growth",
+      "arguments": {
+        "company": "Apple",
+        "start_year": 2003,
+        "end_year": 2007
+      }
+    }
+  },
+  {
+    "prompt": "Calculate Microsoft revenue growth between 2004 and 2005",
+    "expected": {
+      "tool": "calculate_growth",
+      "arguments": {
+        "company": "Microsoft",
+        "start_year": 2004,
+        "end_year": 2005
+      }
+    }
+  },
+  {
+    "prompt": "Calculate Nvidia revenue growth between 2005 and 2007",
+    "expected": {
+      "tool": "calculate_growth",
+      "arguments": {
+        "company": "Nvidia",
+        "start_year": 2005,
+        "end_year": 2007
+      }
+    }
+  },
+  {
+    "prompt": "Calculate Apple revenue growth between 2006 and 2009",
+    "expected": {
+      "tool": "calculate_growth",
+      "arguments": {
+        "company": "Apple",
+        "start_year": 2006,
+        "end_year": 2009
+      }
+    }
+  },
+  {
+    "prompt": "Calculate Microsoft revenue growth between 2007 and 2011",
+    "expected": {
+      "tool": "calculate_growth",
+      "arguments": {
+        "company": "Microsoft",
+        "start_year": 2007,
+        "end_year": 2011
+      }
+    }
+  },
+  {
+    "prompt": "Calculate Nvidia revenue growth between 2008 and 2009",
+    "expected": {
+      "tool": "calculate_growth",
+      "arguments": {
+        "company": "Nvidia",
+        "start_year": 2008,
+        "end_year": 2009
+      }
+    }
+  },
+  {
+    "prompt": "Calculate Apple revenue growth between 2009 and 2011",
+    "expected": {
+      "tool": "calculate_growth",
+      "arguments": {
+        "company": "Apple",
+        "start_year": 2009,
+        "end_year": 2011
+      }
+    }
+  },
+  {
+    "prompt": "Calculate Microsoft revenue growth between 2010 and 2013",
+    "expected": {
+      "tool": "calculate_growth",
+      "arguments": {
+        "company": "Microsoft",
+        "start_year": 2010,
+        "end_year": 2013
+      }
+    }
+  },
+  {
+    "prompt": "Calculate Nvidia revenue growth between 2011 and 2015",
+    "expected": {
+      "tool": "calculate_growth",
+      "arguments": {
+        "company": "Nvidia",
+        "start_year": 2011,
+        "end_year": 2015
+      }
+    }
+  },
+  {
+    "prompt": "Calculate Apple revenue growth between 2012 and 2013",
+    "expected": {
+      "tool": "calculate_growth",
+      "arguments": {
+        "company": "Apple",
+        "start_year": 2012,
+        "end_year": 2013
+      }
+    }
+  },
+  {
+    "prompt": "Calculate Microsoft revenue growth between 2013 and 2015",
+    "expected": {
+      "tool": "calculate_growth",
+      "arguments": {
+        "company": "Microsoft",
+        "start_year": 2013,
+        "end_year": 2015
+      }
+    }
+  },
+  {
+    "prompt": "Calculate Nvidia revenue growth between 2014 and 2017",
+    "expected": {
+      "tool": "calculate_growth",
+      "arguments": {
+        "company": "Nvidia",
+        "start_year": 2014,
+        "end_year": 2017
+      }
+    }
+  },
+  {
+    "prompt": "Estimate Apple's sales increase from 2010 to 2011",
+    "expected": {
+      "tool": "calculate_growth",
+      "arguments": {
+        "company": "Apple",
+        "start_year": 2010,
+        "end_year": 2011
+      }
+    }
+  },
+  {
+    "prompt": "Estimate Microsoft's sales increase from 2011 to 2013",
+    "expected": {
+      "tool": "calculate_growth",
+      "arguments": {
+        "company": "Microsoft",
+        "start_year": 2011,
+        "end_year": 2013
+      }
+    }
+  },
+  {
+    "prompt": "Estimate Nvidia's sales increase from 2012 to 2015",
+    "expected": {
+      "tool": "calculate_growth",
+      "arguments": {
+        "company": "Nvidia",
+        "start_year": 2012,
+        "end_year": 2015
+      }
+    }
+  },
+  {
+    "prompt": "Estimate Apple's sales increase from 2013 to 2017",
+    "expected": {
+      "tool": "calculate_growth",
+      "arguments": {
+        "company": "Apple",
+        "start_year": 2013,
+        "end_year": 2017
+      }
+    }
+  },
+  {
+    "prompt": "Estimate Microsoft's sales increase from 2014 to 2015",
+    "expected": {
+      "tool": "calculate_growth",
+      "arguments": {
+        "company": "Microsoft",
+        "start_year": 2014,
+        "end_year": 2015
+      }
+    }
+  },
+  {
+    "prompt": "Estimate Nvidia's sales increase from 2015 to 2017",
+    "expected": {
+      "tool": "calculate_growth",
+      "arguments": {
+        "company": "Nvidia",
+        "start_year": 2015,
+        "end_year": 2017
+      }
+    }
+  },
+  {
+    "prompt": "Estimate Apple's sales increase from 2016 to 2019",
+    "expected": {
+      "tool": "calculate_growth",
+      "arguments": {
+        "company": "Apple",
+        "start_year": 2016,
+        "end_year": 2019
+      }
+    }
+  },
+  {
+    "prompt": "Estimate Microsoft's sales increase from 2017 to 2021",
+    "expected": {
+      "tool": "calculate_growth",
+      "arguments": {
+        "company": "Microsoft",
+        "start_year": 2017,
+        "end_year": 2021
+      }
+    }
+  },
+  {
+    "prompt": "Estimate Nvidia's sales increase from 2018 to 2019",
+    "expected": {
+      "tool": "calculate_growth",
+      "arguments": {
+        "company": "Nvidia",
+        "start_year": 2018,
+        "end_year": 2019
+      }
+    }
+  },
+  {
+    "prompt": "Estimate Apple's sales increase from 2019 to 2021",
+    "expected": {
+      "tool": "calculate_growth",
+      "arguments": {
+        "company": "Apple",
+        "start_year": 2019,
+        "end_year": 2021
+      }
+    }
+  },
+  {
+    "prompt": "Estimate Microsoft's sales increase from 2020 to 2023",
+    "expected": {
+      "tool": "calculate_growth",
+      "arguments": {
+        "company": "Microsoft",
+        "start_year": 2020,
+        "end_year": 2023
+      }
+    }
+  },
+  {
+    "prompt": "Estimate Nvidia's sales increase from 2021 to 2025",
+    "expected": {
+      "tool": "calculate_growth",
+      "arguments": {
+        "company": "Nvidia",
+        "start_year": 2021,
+        "end_year": 2025
+      }
+    }
+  },
+  {
+    "prompt": "Estimate Apple's sales increase from 2022 to 2023",
+    "expected": {
+      "tool": "calculate_growth",
+      "arguments": {
+        "company": "Apple",
+        "start_year": 2022,
+        "end_year": 2023
+      }
+    }
+  },
+  {
+    "prompt": "Estimate Microsoft's sales increase from 2023 to 2025",
+    "expected": {
+      "tool": "calculate_growth",
+      "arguments": {
+        "company": "Microsoft",
+        "start_year": 2023,
+        "end_year": 2025
+      }
+    }
+  },
+  {
+    "prompt": "Estimate Nvidia's sales increase from 2024 to 2027",
+    "expected": {
+      "tool": "calculate_growth",
+      "arguments": {
+        "company": "Nvidia",
+        "start_year": 2024,
+        "end_year": 2027
+      }
+    }
+  },
+  {
+    "prompt": "Find Apple filing details about inventory risk",
+    "expected": {
+      "tool": "search_filing",
+      "arguments": {
+        "company": "Apple",
+        "query": "Find Apple filing details about inventory risk"
+      }
+    }
+  },
+  {
+    "prompt": "Find Microsoft filing details about inventory risk",
+    "expected": {
+      "tool": "search_filing",
+      "arguments": {
+        "company": "Microsoft",
+        "query": "Find Microsoft filing details about inventory risk"
+      }
+    }
+  },
+  {
+    "prompt": "Find Nvidia filing details about inventory risk",
+    "expected": {
+      "tool": "search_filing",
+      "arguments": {
+        "company": "Nvidia",
+        "query": "Find Nvidia filing details about inventory risk"
+      }
+    }
+  },
+  {
+    "prompt": "Find Apple filing details about debt maturity",
+    "expected": {
+      "tool": "search_filing",
+      "arguments": {
+        "company": "Apple",
+        "query": "Find Apple filing details about debt maturity"
+      }
+    }
+  },
+  {
+    "prompt": "Find Microsoft filing details about debt maturity",
+    "expected": {
+      "tool": "search_filing",
+      "arguments": {
+        "company": "Microsoft",
+        "query": "Find Microsoft filing details about debt maturity"
+      }
+    }
+  },
+  {
+    "prompt": "Find Nvidia filing details about debt maturity",
+    "expected": {
+      "tool": "search_filing",
+      "arguments": {
+        "company": "Nvidia",
+        "query": "Find Nvidia filing details about debt maturity"
+      }
+    }
+  },
+  {
+    "prompt": "Find Apple filing details about cash flow",
+    "expected": {
+      "tool": "search_filing",
+      "arguments": {
+        "company": "Apple",
+        "query": "Find Apple filing details about cash flow"
+      }
+    }
+  },
+  {
+    "prompt": "Find Microsoft filing details about cash flow",
+    "expected": {
+      "tool": "search_filing",
+      "arguments": {
+        "company": "Microsoft",
+        "query": "Find Microsoft filing details about cash flow"
+      }
+    }
+  },
+  {
+    "prompt": "Find Nvidia filing details about cash flow",
+    "expected": {
+      "tool": "search_filing",
+      "arguments": {
+        "company": "Nvidia",
+        "query": "Find Nvidia filing details about cash flow"
+      }
+    }
+  },
+  {
+    "prompt": "Find Apple filing details about market competition",
+    "expected": {
+      "tool": "search_filing",
+      "arguments": {
+        "company": "Apple",
+        "query": "Find Apple filing details about market competition"
+      }
+    }
+  },
+  {
+    "prompt": "Find Microsoft filing details about market competition",
+    "expected": {
+      "tool": "search_filing",
+      "arguments": {
+        "company": "Microsoft",
+        "query": "Find Microsoft filing details about market competition"
+      }
+    }
+  },
+  {
+    "prompt": "Find Nvidia filing details about market competition",
+    "expected": {
+      "tool": "search_filing",
+      "arguments": {
+        "company": "Nvidia",
+        "query": "Find Nvidia filing details about market competition"
+      }
+    }
+  },
+  {
+    "prompt": "Find Apple filing details about legal proceedings",
+    "expected": {
+      "tool": "search_filing",
+      "arguments": {
+        "company": "Apple",
+        "query": "Find Apple filing details about legal proceedings"
+      }
+    }
+  },
+  {
+    "prompt": "Find Microsoft filing details about legal proceedings",
+    "expected": {
+      "tool": "search_filing",
+      "arguments": {
+        "company": "Microsoft",
+        "query": "Find Microsoft filing details about legal proceedings"
+      }
+    }
+  },
+  {
+    "prompt": "Find Nvidia filing details about legal proceedings",
+    "expected": {
+      "tool": "search_filing",
+      "arguments": {
+        "company": "Nvidia",
+        "query": "Find Nvidia filing details about legal proceedings"
+      }
+    }
+  },
+  {
+    "prompt": "Find Apple filing details about liquidity exposure",
+    "expected": {
+      "tool": "search_filing",
+      "arguments": {
+        "company": "Apple",
+        "query": "Find Apple filing details about liquidity exposure"
+      }
+    }
+  },
+  {
+    "prompt": "Find Microsoft filing details about liquidity exposure",
+    "expected": {
+      "tool": "search_filing",
+      "arguments": {
+        "company": "Microsoft",
+        "query": "Find Microsoft filing details about liquidity exposure"
+      }
+    }
+  },
+  {
+    "prompt": "Find Nvidia filing details about liquidity exposure",
+    "expected": {
+      "tool": "search_filing",
+      "arguments": {
+        "company": "Nvidia",
+        "query": "Find Nvidia filing details about liquidity exposure"
+      }
+    }
+  },
+  {
+    "prompt": "Find Apple filing details about supply chain risks",
+    "expected": {
+      "tool": "search_filing",
+      "arguments": {
+        "company": "Apple",
+        "query": "Find Apple filing details about supply chain risks"
+      }
+    }
+  },
+  {
+    "prompt": "Find Microsoft filing details about supply chain risks",
+    "expected": {
+      "tool": "search_filing",
+      "arguments": {
+        "company": "Microsoft",
+        "query": "Find Microsoft filing details about supply chain risks"
+      }
+    }
+  },
+  {
+    "prompt": "Find Nvidia filing details about supply chain risks",
+    "expected": {
+      "tool": "search_filing",
+      "arguments": {
+        "company": "Nvidia",
+        "query": "Find Nvidia filing details about supply chain risks"
+      }
+    }
+  },
+  {
+    "prompt": "Find Apple filing details about segment performance",
+    "expected": {
+      "tool": "search_filing",
+      "arguments": {
+        "company": "Apple",
+        "query": "Find Apple filing details about segment performance"
+      }
+    }
+  },
+  {
+    "prompt": "Find Microsoft filing details about segment performance",
+    "expected": {
+      "tool": "search_filing",
+      "arguments": {
+        "company": "Microsoft",
+        "query": "Find Microsoft filing details about segment performance"
+      }
+    }
+  },
+  {
+    "prompt": "Find Nvidia filing details about segment performance",
+    "expected": {
+      "tool": "search_filing",
+      "arguments": {
+        "company": "Nvidia",
+        "query": "Find Nvidia filing details about segment performance"
+      }
+    }
+  },
+  {
+    "prompt": "Find Apple filing details about regulatory changes",
+    "expected": {
+      "tool": "search_filing",
+      "arguments": {
+        "company": "Apple",
+        "query": "Find Apple filing details about regulatory changes"
+      }
+    }
+  },
+  {
+    "prompt": "Find Microsoft filing details about regulatory changes",
+    "expected": {
+      "tool": "search_filing",
+      "arguments": {
+        "company": "Microsoft",
+        "query": "Find Microsoft filing details about regulatory changes"
+      }
+    }
+  },
+  {
+    "prompt": "Find Nvidia filing details about regulatory changes",
+    "expected": {
+      "tool": "search_filing",
+      "arguments": {
+        "company": "Nvidia",
+        "query": "Find Nvidia filing details about regulatory changes"
+      }
+    }
+  },
+  {
+    "prompt": "Find Apple filing details about capital expenditure",
+    "expected": {
+      "tool": "search_filing",
+      "arguments": {
+        "company": "Apple",
+        "query": "Find Apple filing details about capital expenditure"
+      }
+    }
+  },
+  {
+    "prompt": "Find Microsoft filing details about capital expenditure",
+    "expected": {
+      "tool": "search_filing",
+      "arguments": {
+        "company": "Microsoft",
+        "query": "Find Microsoft filing details about capital expenditure"
+      }
+    }
+  },
+  {
+    "prompt": "Find Nvidia filing details about capital expenditure",
+    "expected": {
+      "tool": "search_filing",
+      "arguments": {
+        "company": "Nvidia",
+        "query": "Find Nvidia filing details about capital expenditure"
+      }
+    }
+  }
+]
