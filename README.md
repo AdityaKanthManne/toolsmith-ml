@@ -46,3 +46,17 @@ toolsmith-export-trace --dataset data/examples.json --predictions predictions.js
 Import the file into TraceForge with `traceforge-toolsmith-import --events toolsmith-events.jsonl --db traces.db`. Each evaluation case becomes a child span under its ToolSmith run. Events contain tool names and correctness metadata but omit prompts, argument values, and exception text. The `ok`/`error` status describes whether the predicted call matched the evaluation target; no live tool is run by this exporter.
 
 Integration partner: [TraceForge](https://github.com/AdityaKanthManne/traceforge).
+
+## Held-out baseline evaluation
+
+To measure the current heuristic baseline on a larger, reproducible challenge set, run:
+
+```bash
+toolsmith baseline --dataset data/heldout.json
+```
+
+The set contains **90 unique synthetic prompts**, balanced at **30 per supported tool** (revenue, growth, and filing search). It is separate from the 3-example seed set. Revenue and growth each include 15 direct phrasings and 15 lexical-variation cases; filing search covers 10 topics across 3 supported companies.
+
+Observed result from the existing heuristic baseline: **90/90 schema-valid outputs (100%)**, **60/90 correct tool selections (66.7%)**, and **60/90 exact calls (66.7%)**. This shows the schema validator reliably emits valid calls while keyword-based routing misses paraphrases. The 33.3% miss rate is a target for future routing work, not evidence of an accuracy improvement.
+
+This is a synthetic challenge set designed to probe the current baseline, not a representative production corpus. No trained model or external model inference was evaluated, so these figures describe only this heuristic and this dataset.
