@@ -11,5 +11,6 @@ dev = ["pytest>=8"]
 train = ["torch", "transformers>=4.45", "datasets>=3", "peft>=0.13", "trl>=0.12"]
 [project.scripts]
 toolsmith = "toolsmith.core:main"
+toolsmith-export-trace = "toolsmith.trace_export:main"
 [tool.setuptools.packages.find]
 where = ["src"]
